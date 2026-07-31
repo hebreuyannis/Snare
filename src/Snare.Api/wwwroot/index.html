@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Snare</title>
+  <script src="https://unpkg.com/htmx.org@2"></script>
+</head>
+<body>
+  <h1>Snare — Proxy</h1>
+  <button hx-get="/health" hx-target="#status" hx-swap="innerHTML">Ping backend</button>
+  <pre id="status">…</pre>
+</body>
+</html>

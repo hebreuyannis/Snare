@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Snare.Api/Snare.Api.csproj" />
+    <Project Path="src/Snare.Core/Snare.Core.csproj" />
+    <Project Path="src/Snare.Proxy/Snare.Proxy.csproj" />
+    <Project Path="src/Snare.Storage/Snare.Storage.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Snare.Proxy.Tests/Snare.Proxy.Tests.csproj" />
+  </Folder>
+</Solution>

@@ -96,13 +96,4 @@ public static class BodyFramingResolver
         return false;
     }
 
-    private static bool HasChunked(string headerValue)
-    {
-        return headerValue.IndexOf(Chunked, StringComparison.OrdinalIgnoreCase) != -1;
-    }
-
-    private static bool IsChunkLocatedAtEnd(string value)
-    {
-        return value.Split(',').Last().Trim().Equals(Chunked);
-    }
 }
